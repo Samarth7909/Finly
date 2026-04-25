@@ -1,0 +1,7 @@
+<% if (typeof errors !== 'undefined' && errors.length > 0) { %>
+  <% errors.forEach(function(error) { %>
+    <div role="alert" class="alert alert-error py-2 text-sm">
+      <span><%= error.msg %></span>
+    </div>
+  <% }) %>
+<% } %>

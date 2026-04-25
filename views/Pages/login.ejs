@@ -1,0 +1,45 @@
+<%- include('../partials/header') %>
+
+  <div class="flex items-center justify-center min-h-[80vh] px-4">
+    <div class="card w-full max-w-md bg-base-100 shadow-xl">
+      <div class="card-body gap-4">
+
+        <div class="text-center">
+          <h1 class="text-3xl font-bold text-base-content">Welcome Back</h1>
+          <p class="text-base-content/60 mt-1">Log in to your Finly account</p>
+        </div>
+
+        <% if (typeof errors !== 'undefined' && errors.length > 0) { %>
+          <div class="flex flex-col gap-1">
+            <% errors.forEach(e => { %>
+              <div class="alert alert-error py-2 text-sm"><span><%= e.msg %></span></div>
+            <% }) %>
+          </div>
+        <% } %>
+
+        <form action="/user/login" method="POST" class="flex flex-col gap-3">
+          <label class="form-control w-full">
+            <div class="label"><span class="label-text font-medium">Email</span></div>
+            <input type="email" name="email" placeholder="you@example.com"
+              class="input input-bordered w-full" required />
+          </label>
+
+          <label class="form-control w-full">
+            <div class="label"><span class="label-text font-medium">Password</span></div>
+            <input type="password" name="password" placeholder="••••••••"
+              class="input input-bordered w-full" required />
+          </label>
+
+          <button type="submit" class="btn btn-primary w-full mt-2">Log In</button>
+        </form>
+
+        <p class="text-center text-sm text-base-content/60">
+          Don't have an account?
+          <a href="/user/signup" class="link link-primary font-medium">Sign up</a>
+        </p>
+
+      </div>
+    </div>
+  </div>
+
+<%- include('../partials/footer') %>

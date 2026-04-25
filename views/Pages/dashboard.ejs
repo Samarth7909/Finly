@@ -1,0 +1,48 @@
+<%- include('../partials/header') %>
+
+  <div class="max-w-4xl mx-auto px-6 py-10">
+
+    <div class="flex items-center justify-between mb-8">
+      <div>
+        <h1 class="text-3xl font-bold text-base-content">Dashboard</h1>
+        <p class="text-base-content/60 mt-1">Welcome back, <span class="font-semibold text-primary"><%= email %></span></p>
+      </div>
+      <a href="/user/logout" class="btn btn-outline btn-error btn-sm">Logout</a>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="card bg-base-100 shadow border border-base-200">
+        <div class="card-body">
+          <h2 class="card-title text-primary">Balance</h2>
+          <p class="text-3xl font-bold text-base-content">$0.00</p>
+          <p class="text-base-content/50 text-sm">Total balance</p>
+        </div>
+      </div>
+      <div class="card bg-base-100 shadow border border-base-200">
+        <div class="card-body">
+          <h2 class="card-title text-success">Income</h2>
+          <p class="text-3xl font-bold text-base-content">$0.00</p>
+          <p class="text-base-content/50 text-sm">This month</p>
+        </div>
+      </div>
+      <div class="card bg-base-100 shadow border border-base-200">
+        <div class="card-body">
+          <h2 class="card-title text-error">Expenses</h2>
+          <p class="text-3xl font-bold text-base-content">$0.00</p>
+          <p class="text-base-content/50 text-sm">This month</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card bg-base-100 shadow border border-base-200 mt-8">
+      <div class="card-body">
+        <h2 class="card-title text-base-content mb-4">Recent Transactions</h2>
+        <div class="text-center text-base-content/40 py-10">
+          <p>No transactions yet.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+<%- include('../partials/footer') %>
